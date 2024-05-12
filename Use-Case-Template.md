@@ -1,6 +1,6 @@
 # **Itim project**
 
-**1. Use Case Name: Mikve Search**
+## **1. Use Case Name: Mikve Search**
 
 Short Description: The client searches for a Mikve using various filters, and the results are displayed on a map and in a scrollable list.
 
@@ -29,17 +29,7 @@ Exception Flows:
 If the client enters an invalid address, the system prompts them to correct it.
 If the client's location cannot be determined, the system requests manual location input.
 
-
-
-
-
-
-
-
-
-
-
-**2. Use Case Name: Show Mikve Details**
+## **2. Use Case Name: Show Mikve Details**
 
 Short Description: The client selects a Mikve from the search results to view more detailed information, including the option to navigate to the Mikve.
 
@@ -61,21 +51,7 @@ The client can choose to navigate to the Mikve, which integrates with external n
 Alternative Flows:
 Navigation: If the client selects navigation, the system provides directions using the client's preferred navigation app.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-**3. Use Case Name: Login**
+## **3. Use Case Name: Login**
 
 Short Description: Admin enters the admin page and logs in to the website using a single admin account.
 
@@ -105,17 +81,7 @@ Incorrect Credentials:
 If incorrect login credentials are entered, the system displays an error message.
 After a certain number of unsuccessful attempts, the system may lock the account or require additional verification to prevent unauthorized access.
 
-
-
-
-
-
-
-
-
-
-
-**4. Use Case Name: Download Data**
+## **4. Use Case Name: Download Data**
 
 Short Description: The Admin can export past version of the data of Mikves into an Excel file. 
 
@@ -141,26 +107,7 @@ The Admin is prompted to try again.
 - File Generation Error:
 If the Excel file cannot be generated, an error message is shown. The Employee is advised to retry the operation.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-**5. Use Case Name: Edit Mikve**
+## **5. Use Case Name: Edit Mikve**
 
 Short Description: The Admin modifies details of an existing Mikve entry.
 
@@ -181,30 +128,7 @@ The system validates and saves the changes to the Database.
 Exception Flows:
 Validation Error: If input validation fails, the system displays an error message. The Admin can correct the data and resubmit.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-**6. Use Case Name: Add Mikve**
+## **6. Use Case Name: Add Mikve**
 
 Short Description: The Admin adds a new Mikve entry to the system.
 
@@ -225,31 +149,7 @@ The system validates and saves the new entry to the Database.
 Exception Flows:
 Validation Error: If the new Mikve data fails validation, the system shows an error message. The Admin can correct the data and resubmit.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-**7. Use Case Name: Delete Mikve**
+## **7. Use Case Name: Delete Mikve**
 
 Short Description: The Admin deletes an existing Mikve entry.
 
@@ -271,7 +171,7 @@ The system deletes the Mikve from the Database.
 Exception Flows:
 Deletion Failure: If the system cannot delete the Mikve, it displays an error message. The Admin is informed of the failure and advised to try again.
 
-**8. Use Case Name: Sanitation Status Update**
+## **8. Use Case Name: Sanitation Status Update**
 
 Short Description: The Admin uploads a file containing the latest sanitation information for all the Mikves. The system processes the file and calculates a sanitation status for each Mikve using its own algorithm.
 
@@ -299,7 +199,7 @@ File Upload Error: If the file fails to upload, the system displays an error mes
 File Processing Error: If the system encounters an error while processing the file, an error message is displayed, and the Admin is advised to try again.
 Validation Error: If the file format or content fails validation, the system shows an error message and prompts the Admin to correct the file and resubmit.
 
-**9. Use Case Name: Admin Mikve Search**
+## **9. Use Case Name: Admin Mikve Search**
 Short Description: The Admin searches for a specific Mikve using search criteria and has the option to update or delete it.
 
 Actors: Admin, Database
