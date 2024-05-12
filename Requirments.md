@@ -1,5 +1,5 @@
 ## Functional Requirements
-**1. Mikve Search:**
+### **1. Mikve Search:**
 - The system must allow clients to search for Mikves using address or location data.
 - The system must support filtering Mikves based on various criteria:
 	1. Accessibility options (e.g., wheelchair accessible, parking available)
@@ -8,7 +8,7 @@
 - The system must display search results on a map and in a scrollable list, sorted by proximity.
 - The system must handle scenarios where no Mikves match the search criteria or the location is invalid.
 
-** 2. Show Mikve Details:**
+**2. Show Mikve Details:**
 - The system must display detailed information for a selected Mikve: name, phone number (if available), address, parking, accessibility features, hygiene etc.
 - The system must provide an option for clients to navigate to the Mikve via google maps.
 
