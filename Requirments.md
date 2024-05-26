@@ -52,5 +52,5 @@ Search Mikve by criteria (city, name, street, ID), display results, show error i
 Please upload a CSV file.").
 
 ### **4. Security:
--Require login to access Admin functions like search, update, and delete Mikves.
+- Require login to access Admin functions like search, update, and delete Mikves.
 
