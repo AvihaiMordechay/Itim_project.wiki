@@ -23,11 +23,12 @@ The system displays the matching Mikves on a map and in a scrollable list, sorte
 The client views the search results.
 
 Alternative Flows:
-If no Mikves match the search criteria, the system displays a message indicating no results found and suggests adjusting the filters.
+If the client does not enter a location the in the search form we will display a list of mikvehs not based on location. 
 
 Exception Flows:
 If the client enters an invalid address, the system prompts them to correct it.
 If the client's location cannot be determined, the system requests manual location input.
+If no Mikves match the search criteria, the system displays a message indicating no results found and suggests adjusting the filters.
 
 ## **2. Show Mikve Details**
 
@@ -46,7 +47,6 @@ Basic Flow:
 The client selects a Mikve from the search results.
 The system retrieves and displays detailed information about the selected Mikve.
 The client can choose to navigate to the Mikve, which integrates with external navigation apps.
-
 
 Alternative Flows:
 Navigation: If the client selects navigation, the system provides directions using the client's preferred navigation app.
@@ -100,7 +100,7 @@ The system retrieves the data from the Database and generates an Excel file.
 The Excel file is downloaded to the Admin's computer.
 
 Exception Flows:
-	- Data Retrieval Failure:
+- Data Retrieval Failure:
 If the system cannot retrieve the data, it displays an error message.
 The Admin is prompted to try again.
 
