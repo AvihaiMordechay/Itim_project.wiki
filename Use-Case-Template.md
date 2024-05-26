@@ -192,6 +192,7 @@ The Admin uploads the file with the sanitation data.
 The system processes the file and calculates a sanitation status for each Mikve using its own algorithm.
 The system updates the Database with the calculated sanitation status for each Mikve.
 The system provides feedback to the Admin on the status update.
+
 Exception Flows:
 
 File Upload Error: If the file fails to upload, the system displays an error message and prompts the Admin to try again.
@@ -221,13 +222,11 @@ The system queries the Database and displays the results based on the search cri
 The Admin selects a specific Mikve from the search results.
 The Admin chooses to either update the Mikve details or delete the Mikve.
 The system either allows the Admin to update the Mikve or deletes the selected Mikve from the Database.
-Alternative Flows:
-
-No Search Results: If the search yields no results, the system displays a message indicating that no Mikve matches the search criteria.
 
 Exception Flows:
 Update or Deletion Failure: If there is a failure in updating or deleting the Mikve, an error message is displayed. The Admin is prompted to try again or take alternative action.
 
+No Search Results: If the search yields no results, the system displays a message indicating that no Mikve matches the search criteria.
 
 
 
