@@ -1,0 +1,1 @@
+![]("C:\Users\omerz\OneDrive\שולחן העבודה\Screenshot 2024-06-01 124830.png")
