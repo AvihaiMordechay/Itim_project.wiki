@@ -1,12 +1,15 @@
-| Risk ID | Risk Description                                | Likelihood (Chance) | Impact (Risk) | Mitigation Strategy                                                                                        |
-|---------|-------------------------------------------------|---------------------|---------------|-------------------------------------------------------------------------------------------------------------|
-| R-001   | Requirement changes mid-development             | Medium              | Medium        | Implement a change management process, regular meetings with stakeholders, flexible planning.               |
-| R-002   | Inaccurate initial time estimation              | Medium              | Medium        | Work on the project quickly to ensure spare time before submission for adjustments.                         |
-| R-003   | Miscommunication among team members             | Medium              | Medium        | Regular team meetings, clear communication channels, use of project management tools.                       |
-| R-004   | Unclear requirements leading to incorrect implementation | Low           | Low           | Detailed requirement gathering, regular requirement reviews, regular meetings with the client.              |
-| R-005   | Two team members are called to reserves due to war | High           | High          | Ensure proper documentation, cross-training, and backup plans for key tasks.                                |
-| R-006   | Data quality issues with mikveh information     | Medium              | High          | Regular data validation, establish communication with data providers for quick issue resolution.            |
-| R-007   | Changes requested by the nonprofit organization | High                | Medium        | Regular feedback sessions, flexible planning, quick iteration cycles.                                        |
-| R-008   | Technical issues with integrating the map API   | Medium              | Medium        | Regular testing, have a backup map service, maintain communication with API provider for support.           |
-| R-009   | Security vulnerabilities in admin interface     | Low                 | High          | Conduct security audits, implement strong authentication and authorization mechanisms, regular security patches. |
-| R-010   | System downtime due to server issues            | Low                 | High          | Use reliable hosting services, implement redundancy, regular system monitoring and backups.                |
+<html>
+<body>
+<!--StartFragment-->
+Risk ID | Risk Description | Likelihood (Chance) | Impact (Risk) | Mitigation Strategy
+-- | -- | -- | -- | --
+R-001 | Technical issues with integrating the map API | Medium | High | Conduct thorough testing of the API integration, maintain regular communication with the API provider, and have a backup plan using alternative mapping solutions.
+R-002 | Inaccurate data entry by the nonprofit organization | High | Medium | Implement data validation and verification processes, provide training for accurate data entry, and conduct periodic reviews of the entered data.
+R-003 | Two team members are in reserves due to the current war in Israel | High | High | Ensure proper documentation, cross-training, and backup plans for key tasks, and maintain regular communication with the team members.
+R-004 | Difficulty in handling large amounts of mikveh data | Medium | High | Optimize the database design, use efficient data processing techniques, and consider using scalable cloud-based storage solutions.
+R-005 | Inability to accurately geolocate mikvehs due to incorrect address input | Medium | Medium | Implement address validation and correction mechanisms, provide user guidelines for accurate address input, and allow manual corrections for geolocation errors.
+R-006 | Requirement changes by the nonprofit organization | Medium | Medium | Implement a change management process, maintain flexible planning, and conduct regular meetings with stakeholders to manage expectations and incorporate changes smoothly.
+
+<!--EndFragment-->
+</body>
+</html>
