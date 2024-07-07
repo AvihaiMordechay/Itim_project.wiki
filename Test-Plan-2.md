@@ -1,1 +1,7 @@
-[test plan.xlsx](https://github.com/user-attachments/files/16118649/test.plan.xlsx)
+| Test ID | Test Description | Pre-condition | Test Steps | Test Data (input) | Expected Results | Actual Results | Pass / Fail |
+|---------|------------------|----------------|------------|-------------------|------------------|----------------|-------------|
+| 1       | Landing Page Search Functionality | 1. Database contains the Mikves data<br>2. User is on the landing page | 1. Enter a location in the search bar<br>2. Click the search button | "ירושלים" | The map and list update to show Mikvehs in Jerusalem | | |
+| 2       | Filtering Options | User is on the landing page with search results displayed | 1. Select a filter option (e.g., "Open Now")<br>2. Apply the filter | "Open Now" filter | The map and list update to show only Mikvehs that are open now | | |
+| 3       | Map Functionality | User has performed a search | 1. Observe the map<br>2. Click on a Mikveh marker | | Markers appear on the map for each Mikveh. Clicking a marker shows details | | |
+| 4       | List View | User has performed a search | 1. Scroll through the list<br>2. Click on a Mikveh in the list | | All Mikvehs from the search appear in the list, clicking an item shows details | | |
+| 5       | Admin Login | User is on the landing page | 1. Click the admin login button<br>2. Enter valid credentials and submit | Username: "admin"<br>Password: "password123" | User is redirected to the admin page upon successful login | | |
